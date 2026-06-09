@@ -1,0 +1,69 @@
+{
+  "enabledPlugins": {
+    "clarify@kuu-marketplace": true,
+    "frontend-design@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
+    "context7@claude-plugins-official": true,
+    "code-simplifier@claude-plugins-official": true,
+    "playwright@claude-plugins-official": true,
+    "marketing-skills@marketingskills": true,
+    "codex@openai-codex": true,
+    "claude-code-harness@claude-code-harness-marketplace": true,
+    "everything-claude-code@everything-claude-code": true,
+    "vercel@claude-plugins-official": true,
+    "marketing@knowledge-work-plugins": true,
+    "legal@knowledge-work-plugins": true,
+    "data@knowledge-work-plugins": true,
+    "finance@knowledge-work-plugins": true,
+    "productivity@knowledge-work-plugins": true,
+    "product-management@knowledge-work-plugins": true,
+    "bio-research@knowledge-work-plugins": true,
+    "cowork-plugin-management@knowledge-work-plugins": true
+  },
+  "extraKnownMarketplaces": {
+    "kuu-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "fumiya-kume/claude-code"
+      }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
+    },
+    "openai-codex": {
+      "source": {
+        "source": "github",
+        "repo": "openai/codex-plugin-cc"
+      }
+    },
+    "claude-code-harness-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "Chachamaru127/claude-code-harness"
+      }
+    },
+    "everything-claude-code": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/affaan-m/everything-claude-code.git"
+      }
+    },
+    "knowledge-work-plugins": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/anthropics/knowledge-work-plugins.git"
+      }
+    }
+  },
+  "syntaxHighlightingDisabled": true,
+  "effortLevel": "xhigh"
+}

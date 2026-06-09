@@ -1,0 +1,32 @@
+# === 機密・個人データの誤コミット防止 ===
+# このリポジトリには「設定」だけを置く。認証・履歴・個人データは絶対に入れない。
+
+# 認証・アカウント情報
+.credentials.json
+**/.credentials.json
+.claude.json
+**/oauth*
+**/*token*
+**/*secret*
+**/server.json          # pixel-agents のローカルトークン
+
+# 作業履歴・個人データ（万一コピーしても無視）
+projects/
+history.jsonl
+file-history/
+session-data/
+sessions/
+telemetry/
+metrics/
+cost-tracker.log
+bash-commands.log
+shell-snapshots/
+statsig/
+cache/
+downloads/
+plugins/cache/
+plugins/data/
+
+# OS / エディタ
+.DS_Store
+*.swp
